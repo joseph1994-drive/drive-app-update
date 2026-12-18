@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "speed_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "seatbelt_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "mobile_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "overtake_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "redlight_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "helmet_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "triple_riding_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "wrongside_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "signal_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "anpr_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "cctv_camera"
+  },
+  {
+    "name": "Kasaragod - New Bus Stand",
+    "lat": 12.4996,
+    "lng": 74.9869,
+    "speed": 50,
+    "side": "Both",
+    "type": "traffic_camera"
+  }
+]
